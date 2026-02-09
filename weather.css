@@ -1,0 +1,88 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body and overall layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  color: #333;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* Form styling */
+form.input {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 400px;
+}
+
+form.input input[type="text"] {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 2px solid #74ebd5;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+form.input input[type="text"]:focus {
+  border-color: #ACB6E5;
+}
+
+form.input input[type="submit"] {
+  background-color: #74ebd5;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form.input input[type="submit"]:hover {
+  background-color: #ACB6E5;
+}
+
+/* Weather display container */
+.display {
+  background: white;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Weather text */
+.display .name {
+  font-weight: 700;
+  color: #444;
+}
+
+.display p {
+  font-size: 1.25rem;
+  margin: 10px 0;
+  font-weight: 600;
+}
